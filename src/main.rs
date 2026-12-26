@@ -6,12 +6,12 @@ use thirtyfour::common::cookie::Cookie;
 use thirtyfour::prelude::*;
 
 const HEADLESS: bool = false;
-const SEND_AT: &str = "01:33";
+const SEND_AT: &str = "00:01";
 const MESSAGE: &str = "Streak";
 const COOKIES_PATH: &str = "src/cookies.json";
 const LIST_PATH: &str = "src/list.txt";
 const DRIVER_URL: &str = "http://localhost:9515";
-const PAGE_WAIT: u64 = 3;
+const PAGE_WAIT: u64 = 5;
 const RETRY_WAIT: u64 = 5;
 const MAX_RETRIES: u32 = 3;
 
